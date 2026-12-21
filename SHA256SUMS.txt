@@ -1,1 +1,1 @@
-5d643ee062e98a2f504f951e7a7b1a0a6efa4ffe92eac544dc0f3e49d8c1b1a4  XTimer-2.0.0-beta.2-win-x64.zip
+812dec97c3655f33226088260e2c6cc23cce4efcb83e53eaa950f26532e88029  XTimer-2.0.0-beta.3-win-x64.zip
